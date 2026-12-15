@@ -259,7 +259,7 @@ footer{margin:48px 0 0;border-top:1px solid var(--line);padding:24px 0 calc(env(
 
   <div class="notice" role="note">
     <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="10" cy="10" r="8.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 6.2v3.9M10 13.4v.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-    <div><b>쿠팡 파트너스 고지:</b> 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. <b>현재는 파트너스 링크 연결 전이라 수수료가 발생하지 않으며</b>, 링크를 연결하면 이 문구가 활성화됩니다. 가격·재고는 쿠팡 기준이고 구매는 쿠팡에서 합니다.</div>
+    <div><b>쿠팡 파트너스 고지:</b> 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고는 쿠팡 기준이고 구매는 쿠팡에서 합니다.</div>
   </div>
 
   <section class="pick" id="today" aria-labelledby="pick-name">
@@ -855,7 +855,7 @@ footer{margin:48px 0 0;border-top:1px solid var(--line);padding:24px 0 calc(env(
     </p>
     <div class="foot-meta">
       <span>카픽 CarPick · 초안 v0.1</span>
-      <span class="draft">검토용 초안 — 파트너스 링크 미연결</span>
+      
     </div>
   </div>
 </footer>
@@ -980,7 +980,7 @@ footer{margin:48px 0 0;border-top:1px solid var(--line);padding:24px 0 calc(env(
     savedChecks={};store.set('checks',savedChecks);
     boxes.forEach(function(b){b.checked=false;b.closest('li').classList.remove('done')});
   });
-})();
+/* ---- 쿠팡 파트너스 링크 연결 (2026-12-15) ---- */ var partnersLinks={'메이튼 올인원 에어펌프 6000mAh (노즐 세트)':'https://link.coupang.com/a/juxTrYlYOG','싱글레이드 타이어 마모 게이지 측정기':'https://link.coupang.com/a/juyjtqRr6O','타이어 펑크 수리 공구세트 46종':'https://link.coupang.com/a/juyukWcbAa','카파워 점프스타터 CP-13 (12V·7,500mAh·케이스 포함)':'https://link.coupang.com/a/juxQ2mB2iq','케이파이어 차량용 ABC 분말 소화기 0.7kg + 스트랩':'https://link.coupang.com/a/juyarkUSQu','유소픽 차량 비상탈출 안전망치 키링 (안전벨트 커터)':'https://link.coupang.com/a/juyoKm4vJY','벤딕트 하이브리드 와이퍼 운전석+조수석 2p + 리필 2p':'https://link.coupang.com/a/juxV800qEC','불스원 RainOK 에탄올 워셔액 1.8L × 2개':'https://link.coupang.com/a/juymGHpP0S','벤딕트 PM0.3 활성탄 에어컨필터':'https://link.coupang.com/a/jux4LhSPM4','불스원 불스원샷 익스트림 연료첨가제 가솔린 2병':'https://link.coupang.com/a/juyb2mkDBs','월드크린 카워시 세차 버킷 18L + 그릿가드':'https://link.coupang.com/a/juydSDz5lQ','불스원 뉴 크리스탈 고농축 중성 버블 카샴푸 1L':'https://link.coupang.com/a/juyhVuTOk8','코멧 극세사 양면 드라잉 타월 중형 60×40cm 3개':'https://link.coupang.com/a/juyqn7r54e','불스원 RainOK 이지그립 유막제거 + 발수코팅 세트':'https://link.coupang.com/a/jux2tzDR12','신지모루 M-에어핏 맥세이프 차량 무선충전 거치대':'https://link.coupang.com/a/jux7LowDxQ','벤딕트 더볼트 100W 시거잭 충전기':'https://link.coupang.com/a/juygcMRiBo','오토캐스트 미니 피코 CA525-T2 무선 카플레이 어댑터':'https://link.coupang.com/a/juxYcQsxpY','메이튼 스탠다드M 트렁크 정리함':'https://link.coupang.com/a/juykZLOWaq'}; [].forEach.call(document.querySelectorAll('.btn-ph'),function(b){if(b.id==='pick-btn')return;var u=partnersLinks[b.getAttribute('data-name')];if(!u)return;var a=document.createElement('a');a.className=b.className;a.href=u;a.target='_blank';a.rel='sponsored noopener';a.setAttribute('data-name',b.getAttribute('data-name'));a.style.textDecoration='none';a.style.borderStyle='solid';a.innerHTML=b.innerHTML.replace('쿠팡 파트너스 링크 연결 예정','쿠팡에서 보기');b.replaceWith(a);}); var pb=pickBtn.cloneNode(true);pb.textContent='쿠팡에서 보기';pb.style.borderStyle='solid';pickBtn.replaceWith(pb);pb.addEventListener('click',function(){var u=partnersLinks[p.name];if(u)window.open(u,'_blank','noopener');}); var punctureCard=document.getElementById('p-2');if(punctureCard&&grid){grid.appendChild(punctureCard);[].forEach.call(grid.querySelectorAll('.card .idx'),function(el,i){el.textContent=('0'+(i+1)).slice(-2);});} })();
 </script>
 </body>
 </html>
